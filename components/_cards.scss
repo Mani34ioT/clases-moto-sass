@@ -1,0 +1,24 @@
+.cursos-container {
+    @include grid-cursos; // Llama a tu mixin definido en _mixins.scss
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    border: 1px solid #ddd;
+
+    &__title {
+        color: $color-oscuro;
+        margin-bottom: 10px;
+    }
+
+    &__price {
+        font-weight: bold;
+        color: $color-primario;
+        font-size: 1.2rem;
+        margin: 10px 0;
+    }
+}

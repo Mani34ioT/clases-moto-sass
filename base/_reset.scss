@@ -1,0 +1,17 @@
+// scss/base/_reset.scss
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: $fuente-principal; // Usamos tu variable definida en _variables.scss
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
